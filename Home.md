@@ -4,6 +4,7 @@ height="10.9842104111986in"}
 4ID3 - IoT Devices and Networks
 
 Lab 3
+![7169f774b114a30bc9ad903107c3746f](https://user-images.githubusercontent.com/122742601/224577265-13d4cc78-1430-443c-96e0-aa8d1559ac82.png)
 
 Communicating Sensor Data over a Bluetooth Network
 
